@@ -1,0 +1,39 @@
+{
+  "total": 2,
+  "success_rate": "0.0%",
+  "avg_latency_ms": 0,
+  "avg_retries": 0.0,
+  "total_cost_usd": 0.0,
+  "results": [
+    {
+      "id": "r01",
+      "label": "CRM",
+      "category": "real",
+      "prompt": "Build a CRM with login, contacts, dashboard, role-based access, and premium plan with payments. Admins can see analytics.",
+      "success": false,
+      "retries": 0,
+      "latency_ms": 0,
+      "cost_usd": 0.0,
+      "failure_type": "llm_error",
+      "error": "Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc",
+      "endpoints": 0,
+      "tables": 0,
+      "pages": 0
+    },
+    {
+      "id": "r02",
+      "label": "Blog",
+      "category": "real",
+      "prompt": "Blog platform with authors, posts, comments, categories, and admin panel.",
+      "success": false,
+      "retries": 0,
+      "latency_ms": 0,
+      "cost_usd": 0.0,
+      "failure_type": "llm_error",
+      "error": "Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/doc",
+      "endpoints": 0,
+      "tables": 0,
+      "pages": 0
+    }
+  ]
+}
